@@ -44,7 +44,7 @@ const NP='PUNA GLATKA DRVENA JEDNOKRILNA ZAOKRETNA VRATA',NO='OSTAKLJENA GLATKA 
 const mk=o=>Object.assign({tip:'puna',naziv:NP,w:100,h:220,d:10,sw:'desno',ot:'gore',gx:17,gt:17,gb:30,L:2,D:2,mj:'auto',
  nacin:'MONTAŽA U GK ZID d=10 cm',panik:'NE',okov:'KVAKA/KVAKA        1',hidr:'NE',dovr:'DRVENI\nOBUHVATNI',podni:'SA STOP.       -\nBEZ STOP.     -',
  nap:'IZRADA PREMA DETALJNOM RADIONIČKOM NACRTU\nOVJERENOM OD STRANE PROJEKTANTA.\nUZORAK VRATA OBAVEZNO POKAZATI PROJEKTANTU\nKOJI GA TREBA ODOBRITI.\nSVE MJERE KONTROLIRATI U NARAVI.\nSVE KONSTRUKTIVNE DETALJE I STATIKU RIJEŠAVA IZVOĐAČ.'},o);
-let state={g:{objekt:'ZAMJENSKA VIŠESTAMBENA ZGRADA',adresa:'Staroselska 10, Novska',naslov:'UNUTARNJA STOLARIJA',datum:'12. 2024.'},
+let state={g:{objekt:'ZAMJENSKA VIŠESTAMBENA ZGRADA',adresa:'Drziceva 10, Zagreb',naslov:'UNUTARNJA STOLARIJA',datum:'12. 2024.'},
  items:[mk({}),mk({w:80,L:4,D:5}),mk({tip:'ostakljena',naziv:NO,w:80,ot:'dole'})],sel:0};
 try{const s=localStorage.getItem('stolarija-v2');if(s)state=JSON.parse(s)}catch(e){}
 state.items.forEach(it=>{if(it.gx===undefined){it.gx=17;it.gt=17;it.gb=30}});
